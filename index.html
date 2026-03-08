@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌹 Chúc Mừng Ngày Quốc Tế Phụ Nữ 8/3 💐</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+```
+    :root {
+        --pink-primary: #FF69B4;
+        --pink-light: #FFB6C1;
+        --pink-dark: #FF1493;
+        --purple: #DA70D6;
+        --gold: #FFD700;
+        --rose-red: #FF6B9D;
+    }
+
+    body {
+        font-family: 'Segoe UI', 'Georgia', serif;
+        background: linear-gradient(135deg, #FFE5EC 0%, #FFC4D6 25%, #FFB3C6 50%, #FF9CBD 75%, #FFE5EC 100%);
+        background-size: 400% 400%;
+        animation: gradientShift 20s ease infinite;
+        min-height: 100vh;
+        overflow-x: hidden;
+        position: relative;
+        color: #333;
+    }
+
+    @keyframes gradientShift {
+        0%, 100% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+    }
+
+    /* Nhạc nền */
+    #bgMusic {
+        display: none;
+    }
+
+    /* Music Control */
+    .music-btn {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        width: 60px;
+        height: 60px;
+        background: linear-gradient(135deg, var(--pink-primary), var(--pink-dark));
+        border-radius: 50%;
+        border: 3px solid white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 1000;
+        box-shadow: 0 8px 25px rgba(255, 105, 180, 0.6);
+        transition: all 0.3s ease;
+    }
+
+    .music-btn:hover {
+        transform: scale(1.1) rotate(10deg);
+        box-shadow: 0 12px 35px rgba(255, 105, 180, 0.8);
+    }
+
+    .music-btn span {
+        font-size: 28px;
+        animation: musicPulse 1.5s ease infinite;
+    }
+
+    @keyframes musicPulse {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+    }
+
+    /* Rose petals falling */
+    .rose-petal {
+        position: fixed;
+        width: 15px;
+        height: 15px;
+        background: var(--rose-red);
+        border-radius: 50% 0 50% 0;
+        animation: petalFall linear infinite;
+        opacity: 0.8;
+        z-index: 5;
+    }
+
+    @keyframes petalFall {
+        0% {
+            top: -20px;
+            transform: rotate(0deg) translateX(0);
+            opacity: 1;
+        }
+        100% {
+            top: 110vh;
+            transform: rotate(720deg) translateX(100px);
+            opacity: 0.3;
+        }
+    }
+
+    /* Flowers falling */
+    .flower-fall {
+        position: fixed;
+        font-size: 35px;
+        animation: flowerDrop linear infinite;
+        z-index: 5;
+    }
+
+    @keyframes flowerDrop {
+        0% {
+            top: -50px;
+            transform: rotate(0deg);
+            opacity: 1;
+        }
+        100% {
+            top: 110vh;
+            transform: rotate(360deg);
+            opacity: 0.4;
+        }
+    }
+
+    /* Hearts */
+    .heart {
+        position: fixed;
+        color: var(--pink-primary);
+        font-size: 25px;
+        animation: heartFloat linear infinite;
+        z-index: 5;
+    }
+
+    @keyframes heartFloat {
+        0% {
+            bottom: -30px;
+            opacity: 0;
+        }
+        10% {
+            opacity: 1;
+        }
+        90% {
+            opacity: 0.8;
+        }
+        100% {
+            bottom: 110vh;
+            opacity: 0;
+        }
+    }
+
+    /* Sparkles */
+    .sparkle {
+        position: fixed;
+        width: 6px;
+        height: 6px;
+        background: var(--gold);
+        border-radius: 50%;
+        animation: sparkleAnim linear infinite;
+        box-shadow: 0 0 10px var(--gold);
+        z-index: 5;
+    }
+
+    @keyframes sparkleAnim {
+        0%, 100% {
+            opacity: 0;
+            transform: scale(0);
+        }
+        50% {
+            opacity: 1;
+            transform: scale(1.5);
+        }
+    }
+
+    /* Container */
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 40px 20px;
+        position: relative;
+        z-index: 10;
+    }
+
+    /* Header */
+    .header {
+        text-align: center;
+        margin-bottom: 50px;
+        animation: headerSlideDown 1.5s ease-out;
+    }
+
+    @keyframes headerSlideDown {
+        from {
+            opacity: 0;
+            transform: translateY(-100px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .header h1 {
+        font-size: 4em;
+        background: linear-gradient(90deg, var(--pink-primary), var(--purple), var(--pink-dark), var(--pink-primary));
+        background-size: 200% auto;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        animation: titleShine 4s linear infinite;
+        margin-bottom: 20px;
+        font-weight: 900;
+        text-shadow: 3px 3px 6px rgba(255, 105, 180, 0.3);
+        letter-spacing: 3px;
+    }
+
+    @keyframes titleShine {
+        0% { background-position: 0% center; }
+        100% { background-position: 200% center; }
+    }
+
+    .header .date {
+        font-size: 2em;
+        color: var(--pink-dark);
+        font-weight: bold;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 4px rgba(255, 105, 180, 0.3);
+    }
+
+    .header .subtitle {
+        font-size: 1.4em;
+        color: var(--purple);
+        font-style: italic;
+        font-weight: 600;
+    }
+
+    /* Card */
+    .card {
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 30px;
+        padding: 60px 50px;
+        box-shadow: 
+            0 20px 60px rgba(255, 105, 180, 0.4),
+            inset 0 0 50px rgba(255, 182, 193, 0.2);
+        border: 4px solid var(--pink-primary);
+        position: relative;
+        overflow: hidden;
+        animation: cardFloat 4s ease-in-out infinite;
+    }
+
+    @keyframes cardFloat {
+        0%, 100% {
+            transform: translateY(0);
+            box-shadow: 
+                0 20px 60px rgba(255, 105, 180, 0.4),
+                inset 0 0 50px rgba(255, 182, 193, 0.2);
+        }
+        50% {
+            transform: translateY(-10px);
+            box-shadow: 
+                0 30px 70px rgba(255, 105, 180, 0.5),
+                inset 0 0 60px rgba(255, 182, 193, 0.3);
+        }
+    }
+
+    .card::before {
+        content: '🌹';
+        position: absolute;
+        top: -20px;
+        left: -20px;
+        font-size: 60px;
+        animation: cornerFloat 3s ease-in-out infinite;
+        filter: drop-shadow(0 0 10px rgba(255, 105, 180, 0.6));
+    }
+
+    .card::after {
+        content: '💐';
+        position: absolute;
+        bottom: -20px;
+        right: -20px;
+        font-size: 60px;
+        animation: cornerFloat 3s ease-in-out infinite 1.5s;
+        filter: drop-shadow(0 0 10px rgba(255, 105, 180, 0.6));
+    }
+
+    @keyframes cornerFloat {
+        0%, 100% {
+            transform: translateY(0) rotate(0deg) scale(1);
+        }
+        50% {
+            transform: translateY(-15px) rotate(10deg) scale(1.1);
+        }
+    }
+
+    .card-header {
+        text-align: center;
+        margin-bottom: 40px;
+        padding-bottom: 30px;
+        border-bottom: 3px dashed var(--pink-primary);
+    }
+
+    .card-header h2 {
+        font-size: 2.5em;
+        color: var(--pink-dark);
+        margin-bottom: 15px;
+        font-weight: 800;
+    }
+
+    .card-header .flowers {
+        font-size: 50px;
+        margin: 20px 0;
+        animation: flowersBounce 2s ease-in-out infinite;
+    }
+
+    @keyframes flowersBounce {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+    }
+
+    /* Content */
+    .content {
+        font-size: 1.2em;
+        line-height: 2.2;
+        color: #444;
+        text-align: justify;
+    }
+
+    .content p {
+        margin-bottom: 25px;
+        animation: textFadeIn 1s ease-out forwards;
+        opacity: 0;
+    }
+
+    @keyframes textFadeIn {
+        to { opacity: 1; }
+    }
+
+    .content p:nth-child(1) { animation-delay: 0.2s; }
+    .content p:nth-child(2) { animation-delay: 0.4s; }
+    .content p:nth-child(3) { animation-delay: 0.6s; }
+    .content p:nth-child(4) { animation-delay: 0.8s; }
+    .content p:nth-child(5) { animation-delay: 1s; }
+    .content p:nth-child(6) { animation-delay: 1.2s; }
+    .content p:nth-child(7) { animation-delay: 1.4s; }
+    .content p:nth-child(8) { animation-delay: 1.6s; }
+    .content p:nth-child(9) { animation-delay: 1.8s; }
+    .content p:nth-child(10) { animation-delay: 2s; }
+
+    .highlight {
+        color: var(--pink-dark);
+        font-weight: bold;
+        font-size: 1.1em;
+    }
+
+    .emoji-icon {
+        display: inline-block;
+        margin: 0 8px;
+        font-size: 1.4em;
+        animation: iconBounce 1.5s ease-in-out infinite;
+    }
+
+    @keyframes iconBounce {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-8px); }
+    }
+
+    /* Section Title */
+    .section-title {
+        font-size: 1.8em;
+        color: var(--pink-primary);
+        font-weight: 800;
+        margin: 35px 0 20px;
+        text-align: center;
+        text-shadow: 2px 2px 4px rgba(255, 105, 180, 0.3);
+        position: relative;
+    }
+
+    .section-title::before,
+    .section-title::after {
+        content: '❀';
+        position: absolute;
+        font-size: 0.8em;
+        color: var(--purple);
+    }
+
+    .section-title::before {
+        left: 10%;
+    }
+
+    .section-title::after {
+        right: 10%;
+    }
+
+    /* Quote */
+    .quote {
+        background: linear-gradient(135deg, rgba(255, 182, 193, 0.3), rgba(255, 105, 180, 0.2));
+        border-left: 5px solid var(--pink-primary);
+        padding: 25px 30px;
+        margin: 30px 0;
+        border-radius: 15px;
+        font-style: italic;
+        font-size: 1.15em;
+        color: #555;
+        box-shadow: 0 5px 20px rgba(255, 105, 180, 0.2);
+    }
+
+    .quote::before {
+        content: '"';
+        font-size: 3em;
+        color: var(--pink-primary);
+        opacity: 0.3;
+        position: absolute;
+        margin-left: -20px;
+        margin-top: -20px;
+    }
+
+    /* Signature */
+    .signature {
+        text-align: center;
+        margin-top: 50px;
+        padding-top: 35px;
+        border-top: 3px dashed var(--pink-primary);
+    }
+
+    .signature-label {
+        font-size: 1.3em;
+        color: #666;
+        margin-bottom: 10px;
+        font-style: italic;
+    }
+
+    .signature-name {
+        font-size: 2em;
+        color: var(--pink-dark);
+        font-weight: 900;
+        font-family: 'Brush Script MT', cursive;
+        text-shadow: 2px 2px 4px rgba(255, 105, 180, 0.3);
+    }
+
+    /* Thanks Section */
+    .thanks {
+        background: linear-gradient(135deg, var(--pink-light), var(--purple));
+        color: white;
+        padding: 35px;
+        border-radius: 25px;
+        text-align: center;
+        margin-top: 40px;
+        font-size: 1.5em;
+        font-weight: bold;
+        box-shadow: 0 10px 40px rgba(255, 105, 180, 0.5);
+        animation: thanksPulse 3s ease-in-out infinite;
+    }
+
+    @keyframes thanksPulse {
+        0%, 100% {
+            transform: scale(1);
+            box-shadow: 0 10px 40px rgba(255, 105, 180, 0.5);
+        }
+        50% {
+            transform: scale(1.02);
+            box-shadow: 0 15px 50px rgba(255, 105, 180, 0.7);
+        }
+    }
+
+    /* Decorative Elements */
+    .deco-heart {
+        position: fixed;
+        font-size: 80px;
+        opacity: 0.1;
+        z-index: 1;
+        animation: decoFloat 20s ease-in-out infinite;
+    }
+
+    @keyframes decoFloat {
+        0%, 100% {
+            transform: translate(0, 0) rotate(0deg);
+        }
+        25% {
+            transform: translate(50px, -50px) rotate(10deg);
+        }
+        50% {
+            transform: translate(0, -100px) rotate(0deg);
+        }
+        75% {
+            transform: translate(-50px, -50px) rotate(-10deg);
+        }
+    }
+
+    .deco-heart:nth-child(1) { top: 10%; left: 10%; animation-delay: 0s; }
+    .deco-heart:nth-child(2) { top: 20%; right: 15%; animation-delay: 2s; }
+    .deco-heart:nth-child(3) { bottom: 15%; left: 20%; animation-delay: 4s; }
+    .deco-heart:nth-child(4) { bottom: 25%; right: 10%; animation-delay: 6s; }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .header h1 {
+            font-size: 2.5em;
+        }
+
+        .card {
+            padding: 40px 30px;
+        }
+
+        .content {
+            font-size: 1.1em;
+        }
+
+        .section-title::before,
+        .section-title::after {
+            display: none;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .header h1 {
+            font-size: 2em;
+        }
+
+        .header .date {
+            font-size: 1.5em;
+        }
+
+        .card {
+            padding: 30px 20px;
+        }
+
+        .content {
+            font-size: 1em;
+            line-height: 1.9;
+        }
+
+        .section-title {
+            font-size: 1.4em;
+        }
+    }
+</style>
+```
+
+</head>
+<body>
+    <!-- Decorative Hearts -->
+    <div class="deco-heart">💗</div>
+    <div class="deco-heart">💖</div>
+    <div class="deco-heart">💕</div>
+    <div class="deco-heart">💝</div>
+
+```
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+    <source src="https://files.catbox.moe/aqo92b.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Music Control -->
+<div class="music-btn" onclick="toggleMusic()" id="musicBtn">
+    <span id="musicIcon">🎵</span>
+</div>
+
+<div class="container">
+    <!-- Header -->
+    <div class="header">
+        <h1>🌹 CHÚC MỪNG 8/3 🌹</h1>
+        <div class="date">08 • THÁNG 3 • 2026</div>
+        <div class="subtitle">Ngày Quốc Tế Phụ Nữ</div>
+    </div>
+
+    <!-- Main Card -->
+    <div class="card">
+        <div class="card-header">
+            <h2>CHÚC MỪNG CÁC CHỊ EM PHỤ NỮ</h2>
+            <div class="flowers">🌸 🌺 🌻 🌼 🌷</div>
+        </div>
+
+        <div class="content">
+            <p>
+                <span class="emoji-icon">🌹</span>
+                Nhân dịp Quốc tế Phụ nữ <span class="highlight">8 tháng 3</span>, tôi xin gửi đến tất cả 
+                <span class="highlight">chị em phụ nữ</span> những lời chúc tốt đẹp nhất, 
+                chan chứa tình cảm và sự trân trọng sâu sắc nhất.
+                <span class="emoji-icon">🌹</span>
+            </p>
+
+            <div class="section-title">💐 Về Sức Khỏe & Sắc Đẹp 💐</div>
+
+            <p>
+                <span class="emoji-icon">💪</span>
+                Chúc các chị em luôn <span class="highlight">tràn đầy sức khỏe</span>, 
+                khỏe mạnh như hoa xuân nở rộ. Thân thể luôn dẻo dai, tinh thần phơi phới, 
+                tràn đầy năng lượng tích cực. Mỗi ngày thức dậy đều tràn đầy sinh lực, 
+                mỗi tối đi ngủ đều an lành hạnh phúc.
+                <span class="emoji-icon">🌸</span>
+            </p>
+
+            <p>
+                <span class="emoji-icon">👗</span>
+                Chúc các chị em luôn <span class="highlight">xinh đẹp rực rỡ</span>, 
+                như những đóa hoa tươi thắm. Tuổi xuân mãi không phai, 
+                sắc đẹp ngày càng tỏa sáng. Nụ cười luôn rạng rỡ trên môi, 
+                ánh mắt luôn long lanh niềm vui. Dù năm tháng có trôi qua, 
+                vẻ đẹp của các chị em vẫn mãi tươi trẻ trong lòng mọi người.
+                <span class="emoji-icon">💄</span>
+            </p>
+
+            <div class="section-title">💼 Về Sự Nghiệp & Thành Công 💼</div>
+
+            <p>
+                <span class="emoji-icon">🎯</span>
+                Chúc các chị em trong <span class="highlight">sự nghiệp luôn thăng tiến</span>, 
+                vững bước trên con đường mình đã chọn. Công việc thuận lợi, hanh thông, 
+                mọi dự án đều thành công rực rỡ. Được sếp tin tưởng giao việc, 
+                được đồng nghiệp quý trọng, được cấp dưới kính nể.
+                <span class="emoji-icon">📈</span>
+            </p>
+
+            <p>
+                <span class="emoji-icon">👑</span>
+                Chúc các chị em <span class="highlight">đạt được những đỉnh cao mới</span> 
+                trong sự nghiệp. Thăng chức, tăng lương, được tôn vinh xứng đáng. 
+                Mọi nỗ lực đều được đền đáp, mọi cố gắng đều gặt hái thành quả. 
+                Tài năng được phát huy, năng lực được công nhận, vị trí ngày càng cao.
+                <span class="emoji-icon">🏆</span>
+            </p>
+
+            <div class="section-title">❤️ Về Tình Yêu & Gia Đình ❤️</div>
+
+            <p>
+                <span class="emoji-icon">💑</span>
+                Chúc các chị em độc thân sớm tìm được <span class="highlight">người bạn đời</span> 
+                như ý. Tình yêu đẹp như mơ, ngọt ngào như mật, 
+                bền chặt như núi. Gặp được người thương yêu, trân trọng, 
+                hiểu mình và sẵn sàng cùng nhau xây dựng tương lai tươi sáng.
+                <span class="emoji-icon">💕</span>
+            </p>
+
+            <p>
+                <span class="emoji-icon">👨‍👩‍👧‍👦</span>
+                Chúc các chị em đã lập gia đình được <span class="highlight">hạnh phúc viên mãn</span>. 
+                Vợ chồng hòa thuận, con cái ngoan ngoãn, gia đình ấm êm. 
+                Chồng thương yêu, con cái hiếu thảo, cha mẹ hai bên đều khỏe mạnh. 
+                Nhà cửa sum vầy, tiếng cười rộn ràng, bữa cơm đầm ấm.
+                <span class="emoji-icon">🏠</span>
+            </p>
+
+            <div class="section-title">💰 Về Tài Lộc & May Mắn 💰</div>
+
+            <p>
+                <span class="emoji-icon">💸</span>
+                Chúc các chị em <span class="highlight">tài lộc dồi dào</span>, 
+                tiền bạc đầy túi, vàng bạc đầy nhà. Mọi công việc kinh doanh đều thuận lợi, 
+                mọi khoản đầu tư đều sinh lời. Thu nhập tăng cao, 
+                của cải ngày càng nhiều, cuộc sống ngày càng sung túc.
+                <span class="emoji-icon">💎</span>
+            </p>
+
+            <p>
+                <span class="emoji-icon">🍀</span>
+                Chúc các chị em gặp nhiều <span class="highlight">may mắn và thuận lợi</span>. 
+                Vận may luôn mỉm cười, thần tài luôn ghé thăm. 
+                Làm việc gì cũng hanh thông, đi đâu cũng gặp quý nhân. 
+                Mọi ước mơ đều thành hiện thực, mọi kế hoạch đều thành công.
+                <span class="emoji-icon">⭐</span>
+            </p>
+
+            <div class="section-title">🌟 Lời Chúc Đặc Biệt 🌟</div>
+
+            <div class="quote">
+                Phụ nữ là những bông hoa tươi thắm của cuộc đời, 
+                là nguồn cảm hứng bất tận, là sức mạnh thầm lặng nhưng vô cùng to lớn. 
+                Các chị em xứng đáng được yêu thương, trân trọng và tôn vinh mỗi ngày, 
+                không chỉ riêng ngày 8/3.
+            </div>
+
+            <p>
+                <span class="emoji-icon">🌹</span>
+                Chúc tất cả phụ nữ trên thế giới, dù ở vai trò nào - 
+                người mẹ, người vợ, người con gái, người chị em, người bạn, người đồng nghiệp - 
+                đều được <span class="highlight">hạnh phúc trọn vẹn</span>, 
+                an khang, thịnh vượng, và luôn tỏa sáng với vẻ đẹp riêng của mình.
+                <span class="emoji-icon">✨</span>
+            </p>
+
+            <p>
+                <span class="emoji-icon">💐</span>
+                Mong rằng ngày 8/3 này và mọi ngày sau đó, 
+                các chị em luôn nhận được <span class="highlight">tình yêu thương</span>, 
+                sự quan tâm và trân trọng xứng đáng. 
+                Hãy luôn tự tin, mạnh mẽ, và tiếp tục tỏa sáng như những đóa hoa rực rỡ nhất!
+                <span class="emoji-icon">🌺</span>
+            </p>
+        </div>
+
+        <div class="signature">
+            <div class="signature-label">Kính chúc,</div>
+            <div class="signature-name">Nguyễn Văn Phương</div>
+        </div>
+
+        <div class="thanks">
+            🌸 CHÚC MỌI CHỊ EM PHỤ NỮ MÃI XINH ĐẸP, HẠNH PHÚC VÀ THÀNH CÔNG! 🌸
+        </div>
+    </div>
+</div>
+
+<script>
+    // Create rose petals
+    function createRosePetal() {
+        const petal = document.createElement('div');
+        petal.className = 'rose-petal';
+        petal.style.left = Math.random() * 100 + '%';
+        petal.style.animationDuration = (Math.random() * 4 + 4) + 's';
+        petal.style.animationDelay = Math.random() * 3 + 's';
+        
+        const colors = ['#FF69B4', '#FF1493', '#FFB6C1', '#FF6B9D', '#DA70D6'];
+        petal.style.background = colors[Math.floor(Math.random() * colors.length)];
+        
+        document.body.appendChild(petal);
+        
+        setTimeout(() => petal.remove(), 12000);
+    }
+
+    // Create flowers
+    function createFlower() {
+        const flowers = ['🌸', '🌺', '🌻', '🌼', '🌷', '🏵️', '💐', '🌹'];
+        const flower = document.createElement('div');
+        flower.className = 'flower-fall';
+        flower.textContent = flowers[Math.floor(Math.random() * flowers.length)];
+        flower.style.left = Math.random() * 100 + '%';
+        flower.style.animationDuration = (Math.random() * 5 + 5) + 's';
+        flower.style.animationDelay = Math.random() * 2 + 's';
+        
+        document.body.appendChild(flower);
+        
+        setTimeout(() => flower.remove(), 12000);
+    }
+
+    // Create hearts
+    function createHeart() {
+        const hearts = ['💗', '💖', '💕', '💝', '💓', '💞'];
+        const heart = document.createElement('div');
+        heart.className = 'heart';
+        heart.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+        heart.style.left = Math.random() * 100 + '%';
+        heart.style.animationDuration = (Math.random() * 6 + 6) + 's';
+        heart.style.animationDelay = Math.random() * 2 + 's';
+        
+        document.body.appendChild(heart);
+        
+        setTimeout(() => heart.remove(), 14000);
+    }
+
+    // Create sparkles
+    function createSparkle() {
+        const sparkle = document.createElement('div');
+        sparkle.className = 'sparkle';
+        sparkle.style.left = Math.random() * 100 + '%';
+        sparkle.style.top = Math.random() * 100 + '%';
+        sparkle.style.animationDuration = (Math.random() * 2 + 1.5) + 's';
+        sparkle.style.animationDelay = Math.random() + 's';
+        
+        document.body.appendChild(sparkle);
+        
+        setTimeout(() => sparkle.remove(), 3000);
+    }
+
+    // Music control
+    let musicPlaying = false;
+    function toggleMusic() {
+        const music = document.getElementById('bgMusic');
+        const icon = document.getElementById('musicIcon');
+        
+        if (musicPlaying) {
+            music.pause();
+            icon.textContent = '🔇';
+        } else {
+            music.play();
+            icon.textContent = '🎵';
+        }
+        musicPlaying = !musicPlaying;
+    }
+
+    // Auto play music
+    document.addEventListener('click', function initMusic() {
+        const music = document.getElementById('bgMusic');
+        music.play().then(() => {
+            musicPlaying = true;
+        }).catch(() => {});
+        document.removeEventListener('click', initMusic);
+    }, { once: true });
+
+    // Voice greeting
+    function playGreeting() {
+        const utterance = new SpeechSynthesisUtterance('Chúc mừng ngày Quốc tế Phụ nữ 8 tháng 3! Chúc tất cả các chị em phụ nữ luôn xinh đẹp, hạnh phúc và thành công!');
+        utterance.lang = 'vi-VN';
+        utterance.rate = 1;
+        utterance.pitch = 1.1;
+        speechSynthesis.speak(utterance);
+    }
+
+    // Start effects
+    function startEffects() {
+        // Rose petals
+        setInterval(createRosePetal, 300);
+        
+        // Flowers
+        setInterval(createFlower, 800);
+        
+        // Hearts
+        setInterval(createHeart, 1000);
+        
+        // Sparkles
+        setInterval(createSparkle, 400);
+
+        // Initial burst
+        for (let i = 0; i < 30; i++) {
+            setTimeout(createRosePetal, i * 100);
+            setTimeout(createFlower, i * 150);
+            setTimeout(createHeart, i * 200);
+            setTimeout(createSparkle, i * 80);
+        }
+
+        // Play greeting after 2 seconds
+        setTimeout(playGreeting, 2000);
+    }
+
+    // Initialize
+    window.addEventListener('load', startEffects);
+</script>
+```
+
+</body>
+</html>
